@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "595312783001",
+    "project_id": "popcors-1",
+    "storage_bucket": "popcors-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:595312783001:android:f8c665e3b8d434fe021208",
+        "android_client_info": {
+          "package_name": "com.popcors.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgZP9_jgNQBuTbK0lJV3Mvy7PUuoMym60"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
